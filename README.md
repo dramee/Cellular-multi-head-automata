@@ -1,1 +1,1 @@
-# Cellular-multi-head-automata
+# Cellular & multi-head-automata
