@@ -1,0 +1,5 @@
+\babel@toc {russian}{}\relax 
+\beamer@sectionintoc {1}{2.1. Определения и пример}{2}{0}{1}
+\beamer@sectionintoc {2}{Предварительные определения}{8}{0}{2}
+\beamer@sectionintoc {3}{2.2. Проблемы пустоты и эквивалентности}{12}{0}{3}
+\beamer@sectionintoc {4}{Дополнение к § 2}{27}{0}{4}

@@ -1,0 +1,3 @@
+H:/Projects/GitHub/Cellular-multi-head-automata/build/CMakeFiles/presentation.dir
+H:/Projects/GitHub/Cellular-multi-head-automata/build/CMakeFiles/edit_cache.dir
+H:/Projects/GitHub/Cellular-multi-head-automata/build/CMakeFiles/rebuild_cache.dir
